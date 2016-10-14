@@ -35,6 +35,24 @@ FEATURES
 
 ![Screen Shot from Browser](https://github.com/WilliamEBrinkman/ESP8266-and-Arduino-Projects/blob/master/ScreenShot.JPG)
 
+To use the program, examine the Browser page and the Door Status.  If the door is in the wrong state, UP or DOWN, check the box for Relay.  The box should remain checked for about 12 seconds while the door moved to the opposite state.  The status of the door will indicate "MOVING".  The checkbox should un-check itself and be ready to toggle to the opposite state.
+
+The distance from the roof is measured by an ultrasonic sensor.  When the door is up and very close to the ceiling, the range detected should be less than 10 inches and the car will be hidden from the sensor.  Once the moving door starts down the track, eventually the sensor is able to detect the next closest object to the floor which may be the car.  If the car is gone, the floor distance is calculated.  Variables door_up and door_down may need to be changed to reflect the conditions in your garage.
+
+Each 2 seconds, the browser client request an XML update from the Esp8266 server.  The formatted data is sent back to the client browse for incorporation into the fields on the left.  Browser Chrome has indicated the operation takes a little over a second to complete so decreasing the time for data requests below 1 second may cause problems with requests overrunning returns causing an eventual Esp8266 software crash.  Most of the return data XML build is done immediately after sending the completed XML status data.  This was done for speed of completion and the maximum oldness (is that a word?) would only be 4 seconds out of phase with real time.  (This is a garage door we are controlling, hopefully not a critical system requiring real time data.)
+
+Testing to verify this code works has been done on PC browsers Chrome, Edge, and Firefox.  Phone browsers testing has occurred on an iphone using both safari and chrome, and several android phones.  This version has shown no problems with any tested browser. (Please see Starting Electronics tutorial and discussion for other observations. [tutorial]  (https://startingelectronics.org/tutorials/arduino/ethernet-shield-web-server-tutorial/SD-card-IO/)
+
+Libraries and download location are listed in the source code and listed here as well.
+#include <FS.h>            // library used to load files into the RAM memory of the ESP (DOES NOT TURN RED)  part of core
+#include <ESP8266WiFi.h>   //https://github.com/esp8266/Arduino
+#include <WiFiUdp.h>       //https://github.com/esp8266/Arduino
+#include <TimeLib.h>       //https://github.com/PaulStoffregen/Time
+#include <Timezone.h>      //https://github.com/JChristensen/Timezone
+#include <TimeAlarms.h>    //https://github.com/PaulStoffregen/TimeAlarms
+#include <NewPing.h>       //http://playground.arduino.cc/Code/NewPing
+
+
 A future enhancement may be to add + and - buttons to the project so the alarm hours can be changed on the browser.
 Another change could be another alarm to provide "On during" then "OFF" for lighting a flagpole or opening/closing drapes.
 
