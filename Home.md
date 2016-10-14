@@ -31,7 +31,7 @@ FEATURES
 
    3.  Two alarms are generated.  First (ALARMtzs) checks everyday at 1 am London time to determine if the time shift has occurred between Daylight Savings and Standard time.  Second alarm (ALARMr1) pulses the closing relay at a specified time if the door is still open.  
 
-   4.  Using the ultrasonic sensor distance, this can also help determine the status of the car, if it is in the garage our out.
+   4.  Using the ultrasonic sensor distance, this can also help determine the status of the car, if it is in the garage or out.
 
 ![Screen Shot from Browser](https://github.com/WilliamEBrinkman/ESP8266-and-Arduino-Projects/blob/master/ScreenShot.JPG)
 
@@ -66,3 +66,26 @@ Another change could be another alarm to provide "On during" then "OFF" for ligh
 
 ![Wemos](https://github.com/WilliamEBrinkman/ESP8266-and-Arduino-Projects/blob/master/Wemos.JPG)
 
+References:
+
+Starting Electronics Tutorial SD Card Web Server I/O
+
+  _https://startingelectronics.org/tutorials/arduino/ethernet-shield-web-server-tutorial/SD-card-IO/_
+
+John Murphy discussion in the above tutorial comment section.
+
+John Murphy ESP8266 porting of the above Starting Electronics Tutorial
+
+   _https://bitbucket.org/hystericallyMad/esp8266-web-server_
+
+Arduino Cookbook 2nd Edition
+
+  Sketch 12.4  Using Arduino as a Clock
+
+  Sketch 12.5  Creating an Alarm to Preiodically Call a Function
+
+  Sketch 15.14  Getting the Time from an Internet Time Server
+
+Time Zone information pulled from JChristensen github page
+
+   _https://github.com/JChristensen/Timezone_
