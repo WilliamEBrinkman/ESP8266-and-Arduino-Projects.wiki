@@ -39,4 +39,4 @@ A future enhancement may be to add + and - buttons to the project so the alarm h
 Another change could be another alarm to provide "On during" then "OFF" for lighting a flagpole or opening/closing drapes.
 
 
-![Wemos Picture](https://www.wemos.cc/product/d1.html)
+
