@@ -33,7 +33,7 @@ FEATURES
 
    4.  Using the ultrasonic sensor distance, this can also help determine the status of the car, if it is in the garage our out.
 
-
+![Screen Shot from Browser](https://github.com/WilliamEBrinkman/ESP8266-and-Arduino-Projects/blob/master/ScreenShot.JPG)
 
 
 
