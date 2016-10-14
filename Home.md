@@ -44,13 +44,21 @@ Each 2 seconds, the browser client request an XML update from the Esp8266 server
 Testing to verify this code works has been done on PC browsers Chrome, Edge, and Firefox.  Phone browsers testing has occurred on an iphone using both safari and chrome, and several android phones.  This version has shown no problems with any tested browser. (Please see Starting Electronics tutorial and discussion for other observations. [tutorial]  (https://startingelectronics.org/tutorials/arduino/ethernet-shield-web-server-tutorial/SD-card-IO/)
 
 Libraries and download location are listed in the source code and listed here as well.
-#include <FS.h>            // library used to load files into the RAM memory of the ESP (DOES NOT TURN RED)  part of core
-#include <ESP8266WiFi.h>   //https://github.com/esp8266/Arduino
-#include <WiFiUdp.h>       //https://github.com/esp8266/Arduino
-#include <TimeLib.h>       //https://github.com/PaulStoffregen/Time
-#include <Timezone.h>      //https://github.com/JChristensen/Timezone
-#include <TimeAlarms.h>    //https://github.com/PaulStoffregen/TimeAlarms
-#include <NewPing.h>       //http://playground.arduino.cc/Code/NewPing
+
+FS.h             library used to load files into the RAM memory of the ESP (DOES NOT TURN RED)  part of core
+
+ESP8266WiFi.h    https://github.com/esp8266/Arduino
+
+WiFiUdp.h        https://github.com/esp8266/Arduino
+
+TimeLib.h        https://github.com/PaulStoffregen/Time
+
+Timezone.h       https://github.com/JChristensen/Timezone
+
+TimeAlarms.h     https://github.com/PaulStoffregen/TimeAlarms
+
+NewPing.h        http://playground.arduino.cc/Code/NewPing
+
 
 
 A future enhancement may be to add + and - buttons to the project so the alarm hours can be changed on the browser.
